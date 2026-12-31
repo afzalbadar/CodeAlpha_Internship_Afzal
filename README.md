@@ -1,17 +1,15 @@
-# CodeAlpha Task 4 — Hotel Reservation System
+# CodeAlpha Task 1 — Student Grade Tracker
 
 **Submitted by:** Mohammad Afzal Badar  
 **Student ID:** CA/DF1/443271
 
 ## Features
-- Room categories: Standard, Deluxe, and Suite, with sample nightly rates in INR.
-- Search room availability by check-in/check-out dates and category.
-- Book an available room and calculate the stay total.
-- Simulated payment confirmation (no real payment is processed).
-- View booking details and cancel an active reservation.
-- Prevent overlapping active reservations for the same room.
-- Save and reload booking records using a local CSV file (`reservations.csv`).
-- Object-oriented design with `Room` and `Reservation` classes and an enum for room types.
+- Add student records with multiple subject scores.
+- Calculate each student's average, highest score, and lowest score.
+- Display a report for all students or search by student ID.
+- Update an existing student's scores.
+- Display class average and students with the highest and lowest averages.
+- Uses Java classes, methods, `ArrayList`, streams, and input validation.
 
 ## Requirements
 Java Development Kit (JDK) 8 or later.
@@ -20,8 +18,8 @@ Java Development Kit (JDK) 8 or later.
 Open a terminal in this folder and run:
 
 ```bash
-javac HotelReservationSystem.java
-java HotelReservationSystem
+javac StudentGradeTracker.java
+java StudentGradeTracker
 ```
 
-The CSV file is created in the program's current working directory when a booking is made or the application exits. The room inventory is sample/demo data and payment is simulated only.
+Records are kept in memory for the current program session.
